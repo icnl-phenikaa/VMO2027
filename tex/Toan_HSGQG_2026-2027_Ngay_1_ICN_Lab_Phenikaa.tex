@@ -1,0 +1,354 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,top=28mm,bottom=22mm,headheight=25pt,headsep=17pt,footskip=31pt]{geometry}
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[unicode,hidelinks,pdfusetitle]{hyperref}
+
+\title{Đề thi và lời giải môn Toán học sinh giỏi quốc gia 2026--2027, ngày thứ nhất}
+\author{ICN Lab - Phenikaa}
+\date{30/12/2026}
+\makeatletter
+\newcommand{\tacgia}{\@author}
+\makeatother
+
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmathfont{Latin Modern Math}
+\definecolor{ink}{HTML}{152D40}
+\definecolor{accent}{HTML}{155C65}
+\definecolor{muted}{HTML}{465966}
+\definecolor{line}{HTML}{ADBBC0}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}\bfseries Toán học \enspace
+  \textnormal{\sffamily\color{muted}Học sinh giỏi quốc gia 2026--2027}}
+\fancyhead[R]{\sffamily\small\color{muted}Ngày thứ nhất \enspace 30/12/2026}
+\fancyfoot[C]{\sffamily\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height\headrulewidth\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.3em}
+\setlength{\jot}{3pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\raggedbottom
+\linespread{1.075}
+
+\newcommand{\cau}[1]{%
+  \noindent{\sffamily\bfseries\color{ink}\fontsize{19}{22}\selectfont Câu #1}%
+  \enspace{\itshape\color{muted}(5,0 điểm).}\par\vspace{2pt}}
+\newcommand{\loigiai}{%
+  \par\addvspace{12pt}%
+  \noindent{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont Lời giải}%
+  \hspace{9pt}{\color{line}\leaders\hrule height 0.4pt\hfill\kern0pt}\hspace{9pt}%
+  {\sffamily\small\color{muted}Tác giả lời giải: \textbf{\color{ink}\tacgia}}\par
+  \nobreak\vspace{1pt}}
+\newcommand{\y}[1]{\textbf{#1)}\enspace}
+\newcommand{\muc}[1]{\textbf{#1}\enspace}
+
+\begin{document}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+
+\thispagestyle{plain}
+\vspace*{-34pt}
+\begingroup
+\setlength{\parskip}{0pt}
+\linespread{1}\fontsize{10.1}{13.3}\selectfont
+\noindent
+\begin{minipage}[t]{0.362\textwidth}
+  \centering\bfseries
+  BỘ GIÁO DỤC VÀ ĐÀO TẠO\par
+  \vspace{-4pt}\rule{25mm}{0.45pt}\par
+  \vspace{24pt}ĐỀ THI CHÍNH THỨC
+\end{minipage}\hfill
+\begin{minipage}[t]{0.622\textwidth}
+  {\centering\bfseries
+   KỲ THI CHỌN HỌC SINH GIỎI QUỐC GIA\\
+   TRUNG HỌC PHỔ THÔNG NĂM HỌC 2026 -- 2027\par
+   \vspace{-4pt}\rule{49mm}{0.45pt}\par}
+  \vspace{2pt}
+  Môn: \textbf{TOÁN HỌC}\\
+  Thời gian làm bài: \textbf{180 phút} \textit{(không kể thời gian giao đề)}\\
+  Ngày thi thứ nhất: \textbf{30/12/2026}\\
+  \textit{Đề thi gồm 01 trang, có 04 câu}
+\end{minipage}\par
+\endgroup
+\vspace{7pt}
+\begingroup
+\linespread{1.01}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\cau{1}
+Cho \(k\) là số nguyên dương, \(k\ge 2\). Gọi \(S_k\) là tập hợp tất cả các hoán vị
+của \(k\) số nguyên dương đầu tiên. Giả sử \(\sigma=(x_1;x_2;\ldots;x_k)\) là một
+phần tử tùy ý của \(S_k\). Đặt
+\[
+  T(\sigma)=\sqrt[3]{|x_1-1|}+\sqrt[3]{|x_2-2|}+\ldots+\sqrt[3]{|x_k-k|}.
+\]
+\y{a}Khi \(k=3\), tìm giá trị lớn nhất của \(T(\sigma)\).
+
+\y{b}Khi \(k=54\), tìm giá trị lớn nhất của \(T(\sigma)\).
+
+\loigiai
+\y{a}Với \(k=3\), ta có đúng \(3!=6\) hoán vị. Tính trực tiếp và nhóm các hoán vị
+có cùng giá trị của \(T\), ta được
+\[
+\renewcommand{\arraystretch}{1.20}
+\begin{array}{c@{\qquad\qquad}c}
+  \sigma & T(\sigma)\\[2pt]\hline
+  (1;2;3) & 0\\
+  (2;1;3),\ (1;3;2) & 2\\
+  (3;2;1) & 2\sqrt[3]{2}\\
+  (2;3;1),\ (3;1;2) & 2+\sqrt[3]{2}
+\end{array}
+\]
+Vì \(\sqrt[3]{2}<2\) nên \(2\sqrt[3]{2}<2+\sqrt[3]{2}\). Do đó
+\[
+  \boxed{\displaystyle\max_{\sigma\in S_3}T(\sigma)=2+\sqrt[3]{2}}.
+\]
+
+\y{b}Đổi chỗ hai nửa của dãy \(1,2,\ldots,54\) thì mỗi số dịch chuyển đúng
+\(27\) vị trí. Hoán vị này cho \(T=54\sqrt[3]{27}=162\). Ta sẽ chứng minh
+không có hoán vị nào cho giá trị lớn hơn.
+
+Đặt \(d_i=|x_i-i|\). Theo bất đẳng thức tam giác, \(d_i\le |x_i-27|+|i-27|\).
+Vì \(x_1,\ldots,x_{54}\) là một hoán vị của \(1,\ldots,54\), ta có
+\[
+  \sum_{i=1}^{54}d_i
+  \le 2\sum_{i=1}^{54}|i-27|
+  =2\left(\frac{26\cdot27}{2}+\frac{27\cdot28}{2}\right)
+  =1458.
+\]
+Với mọi \(u\ge 0\), ta có \(u^3-27u+54=(u-3)^2(u+6)\ge 0\).
+Thay \(u=\sqrt[3]{d_i}\) rồi cộng theo \(i\), ta được
+\[
+  27T(\sigma)\le\sum_{i=1}^{54}(d_i+54)\le1458+54^2=27\cdot162.
+\]
+Dấu bằng đòi hỏi \(d_i=27\) với mọi \(i\). Điều kiện \(1\le x_i\le54\) buộc
+\(x_i=i+27\) khi \(i\le27\) và \(x_i=i-27\) khi \(i\ge28\). Vậy
+\[
+  \boxed{\displaystyle\max_{\sigma\in S_{54}}T(\sigma)=162},
+  \qquad\text{đạt tại }\ \sigma=(28;29;\ldots;54;1;2;\ldots;27).
+\]
+
+\par\endgroup
+\newpage
+\cau{2}
+Trong không gian với hệ trục tọa độ \(Oxyz\), có ba điểm thu sóng được đặt
+lần lượt tại các điểm \(A(4;6;0)\), \(B(-3;5;0)\), \(C(1;-3;0)\).
+Mặt đất được coi là một phần mặt phẳng \((Oxy)\), \(1\) đơn vị đo độ dài
+trên các trục tọa độ \(Ox,Oy,Oz\) ứng với \(10\) mét trên thực tế.
+
+Người ta cần đặt tại điểm \(I\) (\(I\) cách mặt đất \(40\) mét) một trạm phát
+sóng với bán kính phủ sóng \(R\) mét sao cho cả ba điểm thu sóng đặt tại
+\(A,B,C\) đều nằm trong vùng phủ sóng. Ở đây vùng phủ sóng được quy ước là
+tập hợp những điểm \(M\) trong không gian sao cho \(IM\le R\).
+Hãy xác định tọa độ điểm \(I\) sao cho bán kính vùng phủ sóng \(R\) là nhỏ nhất.
+
+\loigiai
+Gọi \(I(x;y;z)\) là vị trí đặt trạm. Vì mỗi đơn vị tọa độ ứng với \(10\) mét
+nên \(|z|=4\). Tính theo đơn vị tọa độ, bình phương các khoảng cách từ trạm
+đến ba điểm thu là
+\[
+  \begin{aligned}
+    D_A &= (x-4)^2+(y-6)^2+16,\\
+    D_B &= (x+3)^2+(y-5)^2+16,\\
+    D_C &= (x-1)^2+(y+3)^2+16.
+  \end{aligned}
+\]
+Với \(I\) cố định, bán kính nhỏ nhất đủ phủ cả ba điểm là
+\(10\sqrt{\max\{D_A,D_B,D_C\}}\) mét. Vì vậy, ta cần tìm giá trị nhỏ nhất
+của \(\max\{D_A,D_B,D_C\}\).
+
+\muc{Xét vị trí cách đều ba điểm thu.}Điều kiện \(D_A=D_B=D_C\) tương đương với
+\[
+  \begin{cases}
+    7x+y=9,\\
+    -x+2y=3
+  \end{cases}
+  \quad\Longleftrightarrow\quad
+  \begin{cases}
+    x=1,\\
+    y=2.
+  \end{cases}
+\]
+Tại vị trí này, \(D_A=D_B=D_C=41\).
+
+\muc{Chứng minh tính tối ưu.}Đặt \(H(1;2;0)\). Từ tọa độ của ba điểm thu, ta có
+\[
+  4\overrightarrow{HA}+3\overrightarrow{HB}+5\overrightarrow{HC}=\vec{0}.
+\]
+Bởi vậy, khi lấy trung bình với các trọng số \(4,3,5\), các số hạng bậc nhất
+theo \(x-1\) và \(y-2\) triệt tiêu. Khai triển cho
+\[
+  \begin{aligned}
+    \max\{D_A,D_B,D_C\}
+    &\ge \frac{4D_A+3D_B+5D_C}{12}\\
+    &=41+(x-1)^2+(y-2)^2\ge41.
+  \end{aligned}
+\]
+Dấu bằng xảy ra khi và chỉ khi \((x;y)=(1;2)\).
+Chọn chiều dương của trục \(Oz\) hướng lên. Nếu trạm ở phía trên mặt đất thì
+\[
+  \boxed{I(1;2;4),\qquad R_{\min}=10\sqrt{41}\,\text{m}}.
+\]
+Nếu cho phép đặt trạm ở cả hai phía của mặt phẳng \((Oxy)\), điểm đối xứng
+\(I'(1;2;-4)\) cũng cho cùng bán kính nhỏ nhất.
+
+\newpage
+\begingroup
+\linespread{1}\fontsize{11.6}{13.8}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\cau{3}
+\y{a}Cho hai đa thức \(f(x)=2x^2+x+5\); \(g(x)=x^2+6x+1\). Chứng minh
+\[
+  \max_{[0;1]} f(x)=\max_{[0;1]}g(x)
+  \qquad\text{và}\qquad
+  \max_{[2;4]} f(x)=\max_{[2;4]}g(x).
+\]
+\y{b}Cho \(n\) là số nguyên dương lớn hơn hoặc bằng \(2026\).
+Trên trục số \(Ox\), cho \(n\) đoạn \([a_1;b_1],[a_2;b_2],\ldots,[a_n;b_n]\)
+đôi một không có điểm chung và \(n\) số thực tùy ý \(M_1,M_2,\ldots,M_n\).
+Có hay không hai đa thức phân biệt \(P(x),Q(x)\) với hệ số thực có cùng bậc \(n\)
+sao cho
+\[
+  \max_{[a_i;b_i]}P(x)=\max_{[a_i;b_i]}Q(x)=M_i,
+  \qquad \forall i=\overline{1,n}\,?
+\]
+
+\loigiai
+\y{a}Với \(x\ge0\), ta có \(f'(x)=4x+1>0\) và \(g'(x)=2x+6>0\).
+Do đó cả hai hàm số đều đạt giá trị lớn nhất tại đầu mút phải của mỗi đoạn. Ta có
+\[
+  \boxed{f(1)=g(1)=8}\qquad\text{và}\qquad\boxed{f(4)=g(4)=41}.
+\]
+
+\y{b}\textbf{Có.} Đánh số lại các đoạn cùng với các \(M_i\) tương ứng sao cho
+\(b_i<a_{i+1}\) với \(1\le i<n\). Ta chọn xen kẽ các đầu mút để làm nơi đạt
+giá trị lớn nhất. Cụ thể, đặt
+\[
+ c_i=\begin{cases}
+    b_i &\text{khi }n-i\text{ chẵn},\\
+    a_i &\text{khi }n-i\text{ lẻ},
+   \end{cases}
+ \qquad
+ W(x)=\prod_{j=1}^n(x-c_j),\qquad W_i(x)=\prod_{j\ne i}(x-c_j).
+\]
+Với \(x\in[a_i;b_i]\), tích \(W_i(x)\) có đúng \(n-i\) thừa số âm, các thừa số
+còn lại đều dương. Nếu \(n-i\) chẵn thì \(W_i(x)>0\) và \(x-c_i\le0\).
+Nếu \(n-i\) lẻ thì \(W_i(x)<0\) và \(x-c_i\ge0\).
+Vậy \(W(x)=(x-c_i)W_i(x)\le0\), với dấu bằng chỉ tại \(c_i\).
+
+Để gán giá trị \(M_i\) tại mỗi \(c_i\), xét đa thức nội suy
+\[
+ H(x)=\sum_{i=1}^n M_i\prod_{j\ne i}\frac{x-c_j}{c_i-c_j}.
+\]
+Các \(c_i\) đôi một khác nhau nên mọi mẫu số đều khác \(0\). Thay \(x=c_i\)
+cho \(H(c_i)=M_i\). Do đó \(H(x)-M_i=(x-c_i)H_i(x)\) với \(H_i\) là đa thức.
+Vì \(W_i\) không triệt tiêu trên \([a_i;b_i]\) nên \(H_i/W_i\) liên tục trên
+cả đoạn, kể cả tại \(c_i\). Do đó
+\[
+ K=\max_{1\le i\le n}\ \max_{x\in[a_i;b_i]}
+ \left|\frac{H_i(x)}{W_i(x)}\right|<+\infty.
+\]
+Với \(\lambda>K\), đặt \(P_\lambda=H+\lambda W\). Trên đoạn thứ \(i\),
+\[
+ P_\lambda(x)-M_i
+   =W(x)\left(\lambda+\frac{H_i(x)}{W_i(x)}\right)\le0
+\]
+vì thừa số trong ngoặc ít nhất bằng \(\lambda-K>0\).
+Dấu bằng đạt được tại \(c_i\). Chọn
+\[
+ \boxed{P=H+(K+1)W,\qquad Q=H+(K+2)W}.
+\]
+Vì \(H\) chỉ chứa các lũy thừa bậc dưới \(n\), còn \(W\) có hệ số cao nhất
+bằng \(1\), hệ số của \(x^n\) trong \(P,Q\) lần lượt là \(K+1,K+2\).
+Vậy \(P,Q\) phân biệt, cùng bậc \(n\) và thỏa mãn đề bài.
+
+\par\endgroup
+\newpage
+\begingroup
+\linespread{1.0}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\cau{4}
+Bạn An chơi trò chơi ghi lên bảng các cặp số. Ban đầu trên bảng chỉ ghi
+sẵn cặp số \((1;15)\). Ở mỗi lượt chơi, bạn An thực hiện một trong các
+thuật toán sau:
+
+*) \textit{Thuật toán \(T_1\):} Bạn An chọn ra một cặp số \((x;y)\) đã xuất hiện trên bảng
+và viết thêm lên bảng cặp số \((x+2y;7x+8y)\) hoặc cặp số \((-y;x+4y)\).
+
+*) \textit{Thuật toán \(T_2\):} Bạn An chọn ra hai cặp số \((x;y),(z;t)\) đã xuất hiện trên
+bảng và viết thêm lên bảng cặp số \((x-z;y-t)\).
+
+\y{a}Chỉ ra cách thực hiện các thuật toán trên sao cho cặp số \((128;-524)\)
+xuất hiện trên bảng.
+
+\y{b}Sau hữu hạn lần bạn An thực hiện các thuật toán trên, cặp số \((2026;2030)\)
+có xuất hiện trên bảng hay không?
+
+{\centering\rule[0.4ex]{16mm}{0.4pt}\enspace\textbf{HẾT}\enspace
+\rule[0.4ex]{16mm}{0.4pt}\par}
+{\small\itshape
+* Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay;\\
+* Giám thị KHÔNG giải thích gì thêm.\par}
+
+\loigiai
+\y{a}Chỉ cần thực hiện ba lượt.
+
+\muc{Lượt 1.}Dùng phép biến đổi thứ nhất của \(T_1\) với cặp \((1;15)\),
+ta ghi thêm
+\[
+ (1+2\cdot15;\,7\cdot1+8\cdot15)=(31;127).
+\]
+\muc{Lượt 2.}Dùng phép biến đổi thứ hai của \(T_1\) với cặp \((31;127)\),
+ta ghi thêm
+\[
+ (-127;\,31+4\cdot127)=(-127;539).
+\]
+\muc{Lượt 3.}Cặp ban đầu vẫn còn trên bảng. Dùng \(T_2\) lấy cặp ban đầu
+trừ cặp vừa nhận được, ta có
+\[
+ (1;15)-(-127;539)=(1+127;\,15-539)=\boxed{(128;-524)}.
+\]
+
+\y{b}Từ \(15=2\cdot1+13\), ta xét biểu thức
+\(L(x;y)=2x-y\). Ta sẽ chứng minh rằng mọi cặp số trên bảng đều thỏa mãn
+\[
+ 13\mid L(x;y).
+\]
+Ban đầu \(L(1;15)=-13\). Giả sử tính chất trên đúng với tất cả các cặp số
+đã ghi. Với hai phép biến đổi của \(T_1\), ta có
+\[
+ \begin{aligned}
+  L(x+2y;7x+8y)&=-5x-4y=4L(x;y)-13x,\\
+  L(-y;x+4y)&=-x-6y=6L(x;y)-13x.
+ \end{aligned}
+\]
+Với \(T_2\), ta có
+\[
+ L(x-z;y-t)=L(x;y)-L(z;t).
+\]
+Trong cả ba trường hợp, giá trị của \(L\) tại cặp mới đều chia hết cho \(13\).
+Theo quy nạp, tính chất này đúng sau mỗi lượt chơi.
+Trong khi đó,
+\[
+ L(2026;2030)=2\cdot2026-2030=2022=13\cdot155+7.
+\]
+Vậy cặp số \((2026;2030)\) \textbf{không thể xuất hiện} trên bảng.
+
+\par\endgroup
+\end{document}
