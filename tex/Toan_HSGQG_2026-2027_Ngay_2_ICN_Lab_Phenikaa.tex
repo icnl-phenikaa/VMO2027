@@ -1,0 +1,412 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=23mm,top=28mm,bottom=22mm,headheight=25pt,headsep=17pt,footskip=31pt]{geometry}
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\newcommand{\chiahet}{\mathrel{\vcenter{\hbox{\(\vdots\)}}}}
+\newcommand{\khongchiahet}{\mathrel{\ooalign{\hfil\(\chiahet\)\hfil\cr\hfil\(/\)\hfil\cr}}}
+\usepackage[unicode,hidelinks,pdfusetitle]{hyperref}
+
+\title{Đề thi và lời giải môn Toán học sinh giỏi quốc gia 2026--2027, ngày thứ hai}
+\author{ICN Lab - Phenikaa}
+\date{31/12/2026}
+\makeatletter
+\newcommand{\tacgia}{\@author}
+\makeatother
+
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmathfont{Latin Modern Math}
+\definecolor{ink}{HTML}{152D40}
+\definecolor{accent}{HTML}{155C65}
+\definecolor{muted}{HTML}{465966}
+\definecolor{line}{HTML}{ADBBC0}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}\bfseries Toán học \enspace
+  \textnormal{\sffamily\color{muted}Học sinh giỏi quốc gia 2026--2027}}
+\fancyhead[R]{\sffamily\small\color{muted}Ngày thứ hai \enspace 31/12/2026}
+\fancyfoot[C]{\sffamily\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height\headrulewidth\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.3em}
+\setlength{\jot}{3pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\raggedbottom
+\linespread{1.075}
+
+\newcommand{\cau}[2]{%
+  \noindent{\sffamily\bfseries\color{ink}\fontsize{19}{22}\selectfont Câu #1}%
+  \enspace{\itshape\color{muted}(#2,0 điểm).}\par\vspace{2pt}}
+\newcommand{\loigiai}{%
+  \par\addvspace{12pt}%
+  \noindent{\sffamily\bfseries\color{accent}\fontsize{15}{18}\selectfont Lời giải}%
+  \hspace{9pt}{\color{line}\leaders\hrule height 0.4pt\hfill\kern0pt}\hspace{9pt}%
+  {\sffamily\small\color{muted}Tác giả lời giải: \textbf{\color{ink}\tacgia}}\par
+  \nobreak\vspace{1pt}}
+\newcommand{\y}[1]{\textbf{#1)}\enspace}
+\newcommand{\muc}[1]{\textbf{#1}\enspace}
+
+\begin{document}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+
+\thispagestyle{plain}
+\vspace*{-34pt}
+\begingroup
+\setlength{\parskip}{0pt}
+\linespread{1}\fontsize{10.1}{13.3}\selectfont
+\noindent
+\begin{minipage}[t]{0.362\textwidth}
+  \centering\bfseries
+  BỘ GIÁO DỤC VÀ ĐÀO TẠO\par
+  \vspace{-4pt}\rule{25mm}{0.45pt}\par
+  \vspace{24pt}ĐỀ THI CHÍNH THỨC
+\end{minipage}\hfill
+\begin{minipage}[t]{0.622\textwidth}
+  {\centering\bfseries
+   KỲ THI CHỌN HỌC SINH GIỎI QUỐC GIA\\
+   TRUNG HỌC PHỔ THÔNG NĂM HỌC 2026 -- 2027\par
+   \vspace{-4pt}\rule{49mm}{0.45pt}\par}
+  \vspace{2pt}
+  Môn: \textbf{TOÁN HỌC}\\
+  Thời gian làm bài: \textbf{180 phút} \textit{(không kể thời gian giao đề)}\\
+  Ngày thi thứ hai: \textbf{31/12/2026}\\
+  \textit{Đề thi gồm 01 trang, có 03 câu}
+\end{minipage}\par
+\endgroup
+\vspace{7pt}
+\cau{5}{6}
+Xét hai đa thức khác hằng \(f(x),g(x)\) với hệ số nguyên thỏa mãn điều kiện sau:
+Có vô số số nguyên dương \(n\) sao cho \(f(n)\chiahet g(n)\) \((*)\).
+
+\y{a}Chỉ ra hai đa thức khác hằng \(f(x),g(x)\) với hệ số nguyên thỏa mãn điều kiện
+\((*)\) sao cho tồn tại số nguyên dương \(m\) mà \(f(m)\khongchiahet g(m)\).
+
+\y{b}Chứng minh tồn tại một cấp số cộng \((a_k)_{k=1}^{+\infty}\) với công sai \(d>0\)
+sao cho \(f(a_k)\chiahet g(a_k)\) với mọi \(k\in\mathbb{N}^{*}\).
+
+\loigiai
+\y{a}Chọn hai đa thức
+\[
+  \boxed{f(x)=x^2,\qquad g(x)=2x.}
+\]
+Với mỗi số nguyên dương \(n\), ta có \(f(n)/g(n)=n/2\).
+Thương này là số nguyên với mọi \(n\) chẵn, nên điều kiện \((*)\) được thỏa mãn.
+Tuy nhiên, khi \(m=1\) thì \(f(1)=1\) không chia hết cho \(g(1)=2\).
+
+\y{b}\muc{Bước 1. Chứng minh số dư bằng không.}
+Chia \(f\) cho \(g\) trong \(\mathbb{Q}[x]\), rồi nhân với một mẫu số chung dương
+của các hệ số trong thương và dư. Ta được
+\[
+  Df(x)=g(x)Q(x)+R(x),
+  \qquad D\in\mathbb{N}^{*},\quad Q,R\in\mathbb{Z}[x],
+\]
+trong đó \(R=0\) hoặc \(\deg R<\deg g\).
+
+Giả sử \(R\ne0\). Vì \(\deg R<\deg g\), với mọi \(n\) đủ lớn ta có
+\(\lvert R(n)\rvert<\lvert g(n)\rvert\). Mặt khác, tại mỗi số \(n\) thỏa mãn
+\((*)\), ta có
+\[
+  R(n)=Df(n)-g(n)Q(n)\in g(n)\mathbb{Z}.
+\]
+Bội duy nhất của \(g(n)\) có giá trị tuyệt đối nhỏ hơn \(\lvert g(n)\rvert\) là \(0\).
+Vì thế \(R\) có vô số nghiệm, mâu thuẫn với giả sử \(R\ne0\). Suy ra \(Df=gQ\).
+
+\muc{Bước 2. Chọn cấp số cộng.}
+Vì \(g\) chỉ có hữu hạn nghiệm, theo \((*)\) ta chọn được một số nguyên dương
+\(n_0\) sao cho \(g(n_0)\mid f(n_0)\) và \(g(n)\ne0\) với mọi \(n\ge n_0\).
+Khi đó \(Q(n_0)=D f(n_0)/g(n_0)\) chia hết cho \(D\). Đặt
+\[
+  \boxed{a_k=n_0+(k-1)D,\qquad k=1,2,\ldots}
+\]
+Vì \(Q\) có hệ số nguyên và \(a_k\equiv n_0\pmod D\), ta có
+\(Q(a_k)\equiv Q(n_0)\equiv0\pmod D\). Do đó
+\[
+  \frac{f(a_k)}{g(a_k)}=\frac{Q(a_k)}{D}\in\mathbb{Z}.
+\]
+Cấp số cộng trên thỏa mãn yêu cầu với công sai \(d=D>0\).
+\newpage
+\begingroup
+\linespread{1.0}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\cau{6}{7}
+Cho tam giác \(ABC\) cố định có \(\widehat{BAC}<90^\circ\).
+Hai đường thẳng thay đổi \(d_1,d_2\) đi qua \(A\) và luôn vuông góc với nhau.
+Gọi \(X\) và \(Y\) lần lượt là giao điểm thứ hai của \(d_1\) và \(d_2\) với đường
+tròn tâm \(B\) bán kính \(BA\) và đường tròn tâm \(C\) bán kính \(CA\) tương ứng
+(trong trường hợp đường thẳng tiếp xúc với đường tròn tại \(A\), ta quy ước
+giao điểm là \(A\)).
+
+\y{a}Khi đường thẳng \(BC\) cắt đường thẳng \(XY\) tại điểm \(D\) khác \(B,C,X,Y\),
+ta gọi \(S\) là giao điểm khác \(D\) của hai đường tròn ngoại tiếp các tam giác
+\(BXD\) và \(CYD\). Chứng minh
+\[
+ \frac{SB}{SC}=\frac{AB}{AC}
+ \quad\text{và}\quad \widehat{BSC}=180^\circ-\widehat{BAC}.
+\]
+
+\y{b}Tìm tất cả các điểm cố định \(P\) trên mặt phẳng sao cho hình chiếu vuông góc
+của \(P\) lên đường thẳng \(XY\) luôn thuộc một đường tròn cố định khi \(d_1,d_2\)
+thay đổi.
+
+\loigiai
+a)\enspace Gọi \(M\) là trung điểm của \(BC\) và đặt \(r=MB=MC\).
+Vì \(\widehat{BAC}<90^\circ\) nên \(A\) nằm ngoài đường tròn đường kính \(BC\),
+tức là \(MA>r\). Lấy \(U\) trên đoạn \(MA\) sao cho \(MU\cdot MA=r^2\).
+
+Từ \(MU/MB=MB/MA\) và góc chung tại \(M\), ta có
+\(\triangle MUB\sim\triangle MBA\). Tương tự,
+\(\triangle MUC\sim\triangle MCA\). Suy ra
+\[
+ \frac{UB}{AB}=\frac{UC}{AC}=\frac{r}{MA}<1,\qquad
+ \widehat{BUM}=\widehat{ABC},\quad \widehat{MUC}=\widehat{ACB}.
+\]
+Vì \(B,C\) nằm khác phía đối với \(AM\) và tổng hai góc trên nhỏ hơn \(180^\circ\) nên
+\[
+ \widehat{BUC}=\widehat{BUM}+\widehat{MUC}
+ =\widehat{ABC}+\widehat{ACB}=180^\circ-\widehat{BAC}.
+\]
+
+Như vậy, \(U\) thỏa mãn cả hai đẳng thức cần chứng minh. Để thấy \(U\) chính
+là \(S\), ta sẽ chỉ ra rằng có một phép đồng dạng thuận tâm \(U\) biến \(B,C\)
+lần lượt thành \(X,Y\).
+
+Kí hiệu \(\rho\) là phép đối xứng vectơ qua phương \(d_1\). Vì \(d_1\perp d_2\)
+nên phép đối xứng vectơ qua phương \(d_2\) là \(-\rho\).
+Qua \(B\) và \(C\), kẻ các đường thẳng lần lượt vuông góc với \(d_1\) và \(d_2\).
+Đối xứng \(A\) qua đường thứ nhất ta được \(X\), qua đường thứ hai ta được \(Y\).
+Do đó
+\[
+ \overrightarrow{BX}=\rho(\overrightarrow{AB}),\qquad
+ \overrightarrow{CY}=-\rho(\overrightarrow{AC}).                    \tag{1}
+\]
+Khi có tiếp xúc, phép đối xứng tương ứng giữ nguyên \(A\) nên (1) vẫn đúng.
+
+Vì \(\rho\) đảo hướng góc và \(U,A\) cùng phía đối với \(BC\), xét theo môđun \(360^\circ\) ta có
+\[
+ (\overrightarrow{BX},\overrightarrow{CY})
+ \equiv 180^\circ-(\overrightarrow{AB},\overrightarrow{AC})
+ \equiv(\overrightarrow{UB},\overrightarrow{UC}).
+\]
+Lại có \(CY/BX=AC/AB=UC/UB\). Vì thế, phép đồng dạng thuận \(\Psi\) tâm \(U\)
+đưa \(B\) đến \(C\) biến vectơ \(\overrightarrow{BX}\) thành \(\overrightarrow{CY}\),
+suy ra \(\Psi(X)=Y\).
+
+Vì \(UB<AB=BX\) nên \(X\ne U\). Gọi \(\Phi\) là phép đồng dạng thuận tâm \(U\)
+đưa \(B\) đến \(X\). Hai phép đồng dạng thuận cùng tâm giao hoán nên
+\[
+ \Phi(C)=\Phi(\Psi(B))=\Psi(\Phi(B))=\Psi(X)=Y.
+\]
+Vậy \(\Phi\) biến \(BC\) thành \(XY\) và giữ nguyên \(U\). Với \(D\) như trong
+giả thiết, ta có
+\[
+ \angle UBD\equiv\angle UXD,\qquad
+ \angle UCD\equiv\angle UYD\pmod{180^\circ}.
+\]
+Suy ra \(U\in(BXD)\cap(CYD)\). Vì \(U\notin BC\) nên \(U\ne D\). Vậy \(S=U\).
+\par\endgroup
+\newpage
+\begingroup
+\linespread{1.00}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+b)\enspace Gọi \(N\) là trung điểm của \(XY\) và đặt \(\ell=XY\). Ta sẽ thấy rằng
+khi \(N\) chạy trên một đường tròn, góc giữa \(NU\) và \(\ell\) không đổi.
+Thật vậy, từ (1) ta có
+\[
+ \overrightarrow{MN}=\tfrac12\bigl(\overrightarrow{BX}+\overrightarrow{CY}\bigr)
+ =\tfrac12\rho\bigl(\overrightarrow{AB}-\overrightarrow{AC}\bigr)
+ =\rho(\overrightarrow{MB}).
+\]
+Khi \(d_1\) quay một góc \(180^\circ\), vectơ \(\rho(\overrightarrow{MB})\) quay
+trọn một vòng. Vậy \(N\) chạy khắp đường tròn \(\omega\) tâm \(M\), bán kính \(r\).
+
+Phép đồng dạng \(\Phi\) ở ý a) luôn xác định, kể cả khi không có \(D\).
+Vì \(\Phi(M)=N\), \(\Phi(U)=U\) và \(\Phi\) biến \(BC\) thành \(\ell\) nên
+\[
+ (NU,\ell)\equiv(MU,BC)\equiv\theta\pmod{180^\circ},
+ \qquad \theta=(AM,BC).                                      \tag{2}
+\]
+Hệ thức (2) gợi ta xét điểm \(V\) đối xứng với \(U\) qua \(BC\).
+Gọi \(K\) là trung điểm của \(UV\) và \(F_P\) là hình chiếu của điểm \(P\) lên \(\ell\).
+
+{\centering
+\begin{tikzpicture}[x=1.51cm,y=1.51cm,line cap=round,line join=round,
+ font=\small, every node/.style={inner sep=2pt}, draw=ink,
+ dot/.style={circle,fill=ink,inner sep=1.24pt},
+ marked/.style={circle,fill=accent,inner sep=1.45pt}]
+ \coordinate (M) at (0,0);
+ \coordinate (B) at (-1,0);
+ \coordinate (C) at (1,0);
+ \coordinate (A) at (0.9,1.2);
+ \coordinate (U) at (0.4,{8/15});
+ \coordinate (V) at (0.4,{-8/15});
+ \coordinate (K) at (0.4,0);
+ \draw[muted,densely dashed] (M) circle[radius=1] (-.90,.60) node[left] {\(\omega\)};
+ \draw[ink,line width=.6pt] (B)--(A)--(C)--cycle;
+ \draw[accent,line width=.7pt] (M)--(A) (U)--(V);
+ \draw[muted,thin] (K) ++(0,.10)--++(.10,0)--++(0,-.10);
+ \foreach \p/\pos in {A/above,B/left,C/right,M/below left,K/below right}
+   \node[dot,label=\pos:\(\p\)] at (\p) {};
+ \foreach \p/\pos in {U/right,V/right}
+   \node[marked,label=\pos:\(\p\)] at (\p) {};
+ \begin{scope}[shift={(4.65,0)}]
+   \coordinate (O) at (0,0);
+   \coordinate (u) at (0,{2/3});
+   \coordinate (v) at (0,{-2/3});
+   \coordinate (t) at ({-.6*sqrt(.84)},{.8*sqrt(.84)});
+   \coordinate (f) at ($(t)+(.32,.24)$);
+   \coordinate (g) at ($(t)-(.32,.24)$);
+   \draw[accent,line width=.75pt] (O) circle[radius=1];
+   \draw[muted,thin,densely dashed] (-1.26,0)--(1.26,0);
+   \draw[ink!80] (u)--(v);
+   \draw[accent!65!white,thin] (O)--(g) (O)--(f);
+   \draw[ink,line width=.68pt] ($(t)-(.92,.69)$)--($(t)+(.76,.57)$)
+      node[right] {\(\ell\)};
+   \draw[ink] (u)--(f) (v)--(g);
+   \foreach \p in {f,g}{
+     \draw[muted,thin] (\p)++(.06,-.08)--++(.08,.06)--++(-.06,.08);
+   }
+   \node[dot,label=below right:\(K\)] at (O) {};
+   \node[marked,label=right:\(U\)] at (u) {};
+   \node[marked,label=right:\(V\)] at (v) {};
+   \node[marked,label=above left:\(F_U\)] at (f) {};
+   \node[marked,label=above left:\(F_V\)] at (g) {};
+   \node[accent,right] at (.89,.60) {\(\Gamma\)};
+ \end{scope}
+\end{tikzpicture}\par}
+
+Gọi \(U',V'\) lần lượt là ảnh của \(U,V\) qua phép đối xứng trục \(\ell\).
+Với \(R\) là phép quay vectơ góc \(2\theta\), từ (2) ta có
+\[
+ \overrightarrow{NU'}=R(\overrightarrow{NU}),\qquad
+ \overrightarrow{MV}=R(\overrightarrow{MU}).
+\]
+Suy ra
+\[
+ \overrightarrow{VU'}=\overrightarrow{MN}
+    +R\bigl(\overrightarrow{NU}-\overrightarrow{MU}\bigr)
+    =\overrightarrow{MN}-R(\overrightarrow{MN}).
+\]
+Vì \(MN=r\), hiệu của \(\overrightarrow{MN}\) và ảnh của nó qua phép quay
+góc \(2\theta\) có độ dài \(2r|\sin\theta|\). Đối xứng qua \(\ell\) cho \(UV'=VU'\).
+Vì \(F_U,F_V\) lần lượt là trung điểm của \(UU',VV'\), còn \(K\) là trung điểm của \(UV\), nên
+\[
+ KF_U=\tfrac12 VU'=r|\sin\theta|=\tfrac12 UV'=KF_V.
+\]
+Vậy \(F_U,F_V\) cùng thuộc đường tròn cố định \(\Gamma\) tâm \(K\),
+bán kính \(r|\sin\theta|=\mathrm{d}(B,AM)>0\).
+
+Để chứng minh chỉ có hai điểm ấy, ta trở lại (2). Với mỗi phương cho
+trước, kẻ qua \(U\) đường thẳng tạo với phương ấy góc định hướng \(\theta\).
+Vì \(MU<r\), đường này cắt \(\omega\) tại hai điểm phân biệt. Hai vị trí đó
+của \(N\) cho hai đường thẳng \(\ell\) cùng phương đã cho và phân biệt
+vì \(\theta\not\equiv0\pmod{180^\circ}\).
+
+Giả sử hình chiếu của \(P\) luôn nằm trên một đường tròn tâm \(J\).
+Hai hình chiếu của \(P\) lên mỗi cặp đường song song vừa tìm được là hai đầu
+một dây cung. Đường trung trực của dây đi qua \(J\) và là đường
+thẳng song song, cách đều hai đường đã chọn. Do đó, khi thay \(P\) bằng \(U\),
+đường trung trực vẫn giữ nguyên và đi qua \(K\). Xét hai phương khác nhau,
+ta được \(J=K\).
+
+Nếu \(P\ne U\), chọn \(\ell\perp PU\). Khi đó \(F_P=F_U\) nên đường tròn của
+\(P\) cũng là \(\Gamma\). Khi \(\ell\parallel BC\), ta có \(KF_U\perp\ell\),
+tức là \(\ell\) tiếp xúc với \(\Gamma\) tại \(F_U\). Do đó \(F_P=F_U\), suy ra
+\(P\in UV\). Cuối cùng, chọn \(\ell\perp BC\). Vì \(UV\parallel\ell\), ta có
+\[
+ KP^2=KF_P^2-\mathrm{d}(K,\ell)^2
+     =KF_U^2-\mathrm{d}(K,\ell)^2=KU^2.
+\]
+Vì \(K\) là trung điểm của \(UV\) nên \(P=V\).
+Vậy hai điểm cần tìm là \(U\) và \(V\).
+\par\endgroup
+\newpage
+\begingroup
+\linespread{1.02}\selectfont
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\cau{7}{7}
+Trên mặt phẳng, người ta đánh dấu \(N\) điểm phân biệt \((N\ge 10^7)\).
+Một số cặp điểm đánh dấu được nối với nhau bằng các cạnh kết nối một chiều.
+Biết rằng hai điều kiện sau được thỏa mãn:
+
+\hangindent=1.6em\hangafter=1
+\makebox[1.6em][l]{i)}Mỗi cặp điểm đánh dấu được nối với nhau bởi không quá 1 cạnh kết nối một chiều;
+
+\hangindent=1.6em\hangafter=1
+\makebox[1.6em][l]{ii)}Chỉ có đúng 3 cạnh kết nối một chiều đi ra khỏi từ mỗi điểm đánh dấu.
+
+Chứng minh ta có thể chia tập hợp \(N\) điểm đánh dấu đó thành không quá
+\(58\,100\) nhóm sao cho mỗi cạnh kết nối một chiều chỉ nối hai điểm đánh dấu
+thuộc hai nhóm khác nhau và đối với hai nhóm bất kì, tất cả các cạnh kết nối
+một chiều có các đầu mút thuộc hai nhóm đó đều có cùng hướng (hoặc tất cả đều
+từ nhóm thứ nhất đi đến nhóm thứ hai hoặc ngược lại).
+
+{\centering\rule[0.4ex]{16mm}{0.4pt}\enspace\textbf{HẾT}\enspace
+\rule[0.4ex]{16mm}{0.4pt}\par}
+{\small\itshape
+* Thí sinh KHÔNG được sử dụng tài liệu và máy tính cầm tay;\\
+* Giám thị KHÔNG giải thích gì thêm.\par}
+
+
+\loigiai
+\muc{Bước 1. Tô màu bằng 25 màu.}Lập đồ thị vô hướng \(H\) trên \(N\) điểm
+đã cho. Nối hai điểm phân biệt trong \(H\) khi và chỉ khi chúng là hai đầu
+của một đường đi có hướng dài một hoặc hai cạnh trong đề bài.
+
+Từ mỗi điểm có đúng \(3\) cách đi một cạnh và \(3\cdot3=9\) cách đi hai cạnh.
+Với mỗi tập điểm không rỗng \(W\), số cạnh của \(H\) có cả hai đầu trong \(W\)
+vì thế không vượt quá \((3+9)|W|=12|W|\). Thật vậy, mỗi cạnh như thế được
+tính ít nhất một lần khi đếm các đường đi xuất phát từ \(W\), kể cả khi
+điểm trung gian nằm ngoài \(W\).
+
+Trong đồ thị trên \(W\), bậc trung bình không quá \(2\cdot12=24\).
+Do đó ta có thể lần lượt xóa một điểm có bậc không quá \(24\) trong phần
+còn lại cho đến khi hết điểm. Đưa các điểm trở lại theo thứ tự ngược với
+thứ tự xóa. Mỗi điểm khi trở lại có nhiều nhất \(24\) điểm kề đã được tô,
+nên trong \(25\) màu luôn còn một màu khác với màu của tất cả các điểm kề ấy.
+
+Gọi \(c(v)\) là màu của \(v\). Theo i), \(u\to v\to w\) kéo theo \(u\ne w\).
+Do đó
+\[
+ u\to v\ \Longrightarrow\ c(u)\ne c(v),\qquad
+ u\to v\to w\ \Longrightarrow\ c(u)\ne c(w).                \tag{3}
+\]
+
+\muc{Bước 2. Phân nhóm.}Gọi \(T(v)=\{c(w)\mid v\to w\}\) là tập màu của
+các điểm mà \(v\) nối tới. Xếp hai điểm vào cùng một nhóm khi và chỉ khi
+chúng có cùng cặp \(\bigl(c(v),T(v)\bigr)\).
+
+Xét cạnh \(u\to v\). Theo (3), \(c(u)\ne c(v)\) nên \(u,v\) thuộc hai nhóm
+khác nhau. Cũng theo (3), mọi điểm \(w\) với \(v\to w\) đều có màu khác
+\(c(u)\), tức là \(c(u)\notin T(v)\). Nếu có cạnh \(v'\to u'\) từ nhóm
+của \(v\) đến nhóm của \(u\) thì \(c(u)=c(u')\in T(v')=T(v)\), mâu thuẫn.
+Vậy mọi cạnh nối hai nhóm bất kì đều cùng hướng.
+
+\muc{Bước 3. Đếm số nhóm.}Mỗi điểm \(v\) nối tới đúng \(3\) điểm, có thể trùng màu nhau
+nhưng đều khác màu \(c(v)\). Vì thế, ứng với mỗi màu \(c(v)\),
+tập \(T(v)\) gồm từ \(1\) đến \(3\) màu trong \(24\) màu còn lại.
+Vậy số nhóm không vượt quá
+\[
+ \boxed{25\left(\binom{24}{1}+\binom{24}{2}+\binom{24}{3}\right)
+       =25(24+276+2024)=58\,100.}
+\]
+\par\endgroup
+\end{document}

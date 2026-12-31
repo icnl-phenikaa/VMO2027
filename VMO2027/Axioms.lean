@@ -45,3 +45,11 @@ run_cmd do
 #print axioms VMO2027.Ngay1.cau3_b_boxed
 #print axioms VMO2027.Ngay1.cau4_a
 #print axioms VMO2027.Ngay1.cau4_b
+#print axioms VMO2027.Ngay2.cau5_a
+#print axioms VMO2027.Ngay2.cau5_b
+#print axioms VMO2027.Ngay2.cau5_b_boxed
+#print axioms VMO2027.Ngay2.cau6_a
+#print axioms VMO2027.Ngay2.S_eq_U
+#print axioms VMO2027.Ngay2.cau6_b
+#print axioms VMO2027.Ngay2.cau7
+#print axioms VMO2027.Ngay2.cau7_plane
